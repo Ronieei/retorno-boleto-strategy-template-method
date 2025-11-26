@@ -116,7 +116,7 @@ public class Boleto {
             builder.append(format(" Venc: %s", LeituraRetorno.FORMATO_DATA.format(dataVencimento)));
 
         if(dataPagamento != null)
-            builder.append(format(" Pag: %s", LeituraRetorno.FORMATO_DATA_HORA.format(dataPagamento)));
+            builder.append(format(" Pag: %s", LeituraRetorno.FORMATO_DATA_HORA_12h.format(dataPagamento)));
 
         builder.append(format(" Valor: %10.2f", valor));
 
